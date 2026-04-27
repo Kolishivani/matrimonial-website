@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>शुभविवाह — मराठी मॅट्रिमोनियल</title>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi:ital@0;1&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ── RESET & ROOT ──────────────────────────── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --r0:#3d0b14;--r1:#6b1020;--r2:#9b1c2e;--r3:#c9384f;--r4:#fde8eb;
+  --g1:#d4a017;--g2:#f0c040;--g3:#fef3c7;
+  --cream:#fdf6ee;--parch:#f7ede0;
+  --text:#1a0a05;--muted:#7a5c4e;--border:#e8d0bc;
+  --wh:#ffffff;--rad:14px;--rads:9px;
+  --sh:0 4px 20px rgba(61,11,20,.09);--shL:0 12px 44px rgba(61,11,20,.15);
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text);min-height:100vh;overflow-x:hidden}
+button{cursor:pointer;font-family:'DM Sans',sans-serif}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-thumb{background:var(--r2);border-radius:3px}
+
+/* ── NAV ───────────────────────────────────── */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:900;height:60px;
+  background:rgba(61,11,20,.94);backdrop-filter:blur(18px);
+  border-bottom:1px solid rgba(255,255,255,.07);
+  display:flex;align-items:center;justify-content:space-between;padding:0 28px;gap:16px;
+}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:#fff;white-space:nowrap}
+.nav-logo em{color:var(--g2);font-style:normal}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{color:rgba(255,255,255,.75);font-size:13px;padding:7px 12px;border-radius:7px;transition:.2s;white-space:nowrap;cursor:pointer}
+.nav-links a:hover{background:rgba(255,255,255,.1);color:#fff}
+.nav-reg{background:var(--g1);color:var(--r0);border:none;padding:8px 20px;border-radius:50px;font-size:13px;font-weight:600;transition:.2s;white-space:nowrap}
+.nav-reg:hover{background:var(--g2)}
+.hbg{display:none;flex-direction:column;gap:5px;background:none;border:none;padding:4px;cursor:pointer}
+.hbg span{display:block;width:21px;height:2px;background:#fff;border-radius:2px}
+
+/* ── HERO ──────────────────────────────────── */
+.hero{
+  min-height:100vh;display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:100px 24px 72px;position:relative;overflow:hidden;
+  background:
+    radial-gradient(ellipse 90% 70% at 75% 35%,rgba(212,160,23,.13),transparent 60%),
+    radial-gradient(ellipse 60% 80% at 20% 65%,rgba(155,28,46,.2),transparent 60%),
+    linear-gradient(155deg,var(--r0) 0%,#5a0f1e 45%,#3d0b14 100%);
+}
+.hero-om{position:absolute;font-size:420px;line-height:1;color:rgba(255,255,255,.025);top:-70px;right:-90px;pointer-events:none;font-family:'Tiro Devanagari Marathi',serif;animation:omfloat 9s ease-in-out infinite}
+@keyframes omfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-22px)}}
+.hero-inner{position:relative;z-index:1;max-width:700px}
+.hero-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(212,160,23,.14);border:1px solid rgba(212,160,23,.32);color:var(--g2);font-size:11px;letter-spacing:1.8px;text-transform:uppercase;padding:6px 18px;border-radius:50px;margin-bottom:28px;animation:fadeup .7s ease both}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(36px,7vw,70px);font-weight:700;color:#fff;line-height:1.08;margin-bottom:18px;animation:fadeup .7s .1s ease both}
+.hero h1 em{color:var(--g2);font-style:italic}
+.hero-sub{font-family:'Tiro Devanagari Marathi',serif;color:rgba(255,255,255,.72);font-size:16px;line-height:1.75;margin-bottom:38px;animation:fadeup .7s .2s ease both}
+@keyframes fadeup{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+
+/* search bar */
+.srch{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);backdrop-filter:blur(20px);border-radius:var(--rad);padding:16px;display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:10px;align-items:center;animation:fadeup .7s .3s ease both}
+.srch select{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);color:#fff;font-size:13px;padding:10px 13px;border-radius:var(--rads);outline:none;font-family:'Tiro Devanagari Marathi',serif;width:100%;cursor:pointer}
+.srch select option{background:var(--r0)}
+.srch-go{background:var(--r2);color:#fff;border:none;padding:10px 22px;border-radius:var(--rads);font-size:14px;font-weight:500;white-space:nowrap;transition:.2s}
+.srch-go:hover{background:var(--r3)}
+
+/* stats */
+.hero-stats{display:flex;justify-content:center;gap:48px;margin-top:36px;padding-top:30px;border-top:1px solid rgba(255,255,255,.1);animation:fadeup .7s .4s ease both}
+.stat-n{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:700;color:var(--g2);display:block}
+.stat-l{font-size:12px;color:rgba(255,255,255,.52);letter-spacing:.4px;display:block;margin-top:2px}
+
+/* ── SECTION BASE ──────────────────────────── */
+.sec{padding:68px 24px}
+.sec-inner{max-width:1100px;margin:0 auto}
+.sec-label{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--r2);font-weight:600;margin-bottom:8px}
+.sec-title{font-family:'Cormorant Garamond',serif;font-size:clamp(24px,4vw,38px);font-weight:700;color:var(--r0);line-height:1.2;margin-bottom:6px}
+.sec-sub{font-family:'Tiro Devanagari Marathi',serif;color:var(--muted);font-size:15px}
+
+/* ── FILTER CHIPS ──────────────────────────── */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.chip{padding:8px 18px;border-radius:50px;font-size:13px;cursor:pointer;border:1.5px solid var(--border);background:var(--wh);color:var(--muted);transition:.2s;font-family:'Tiro Devanagari Marathi',serif}
+.chip:hover,.chip.active{background:var(--r2);color:#fff;border-color:var(--r2)}
+
+/* ── PROFILE GRID ──────────────────────────── */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.pcard{background:var(--wh);border-radius:var(--rad);border:1px solid var(--border);overflow:hidden;cursor:pointer;transition:transform .25s,box-shadow .25s;position:relative}
+.pcard:hover{transform:translateY(-5px);box-shadow:var(--shL)}
+.pcard-img{height:170px;display:flex;align-items:center;justify-content:center;font-size:70px;position:relative;overflow:hidden}
+.pcard-img img{width:100%;height:100%;object-fit:cover}
+.vbadge{position:absolute;top:9px;right:9px;font-size:10px;padding:3px 8px;border-radius:50px;font-weight:500}
+.vbadge.v{background:#d1fae5;color:#065f46}
+.vbadge.n{background:var(--g3);color:#92400e}
+.prebadge{position:absolute;top:9px;left:9px;background:var(--g1);color:var(--r0);font-size:9px;padding:3px 8px;border-radius:50px;font-weight:700}
+.pcard-body{padding:14px 16px 16px}
+.pcard-name{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:700;color:var(--r0);margin-bottom:4px}
+.pcard-meta{font-size:12px;color:var(--muted);line-height:1.6;font-family:'Tiro Devanagari Marathi',serif}
+.pcard-caste{display:inline-block;margin-top:9px;font-size:11px;padding:3px 10px;border-radius:50px;background:var(--r4);color:var(--r1)}
+.pcard-btns{display:flex;gap:7px;margin-top:11px}
+.pbtn{flex:1;padding:7px;font-size:12px;border-radius:8px;border:1.5px solid var(--border);background:transparent;color:var(--muted);transition:.2s;font-family:'Tiro Devanagari Marathi',serif}
+.pbtn:hover,.pbtn.pri{background:var(--r2);color:#fff;border-color:var(--r2)}
+.no-p{grid-column:1/-1;text-align:center;padding:56px 20px;color:var(--muted);font-size:15px;font-family:'Tiro Devanagari Marathi',serif}
+
+/* ── FEATURES ──────────────────────────────── */
+.feat-bg{background:var(--parch)}
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:16px;margin-top:34px}
+.feat{background:var(--wh);border:1px solid var(--border);border-radius:var(--rad);padding:26px 20px;text-align:center;transition:.2s}
+.feat:hover{box-shadow:var(--sh);transform:translateY(-3px)}
+.feat-icon{font-size:32px;margin-bottom:12px}
+.feat-title{font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:700;color:var(--r0);margin-bottom:5px}
+.feat-desc{font-size:13px;color:var(--muted);line-height:1.6;font-family:'Tiro Devanagari Marathi',serif}
+
+/* ── SUCCESS STORIES ───────────────────────── */
+.stories-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;margin-top:34px}
+.story{background:var(--wh);border:1px solid var(--border);border-radius:var(--rad);padding:26px;position:relative;overflow:hidden}
+.story::before{content:'"';position:absolute;top:-8px;left:16px;font-size:96px;color:var(--r4);font-family:'Cormorant Garamond',serif;line-height:1}
+.story-text{font-family:'Tiro Devanagari Marathi',serif;font-size:14px;color:var(--muted);line-height:1.8;margin-bottom:16px;position:relative;z-index:1;padding-top:18px}
+.story-couple{display:flex;align-items:center;gap:11px}
+.s-avatar{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.s-name{font-family:'Cormorant Garamond',serif;font-size:15px;font-weight:700;color:var(--r0)}
+.s-loc{font-size:12px;color:var(--muted)}
+
+/* ── CTA BANNER ────────────────────────────── */
+.cta-wrap{background:linear-gradient(135deg,var(--r0) 0%,var(--r1) 55%,#5a0f1e 100%);border-radius:22px;padding:52px 36px;text-align:center;position:relative;overflow:hidden}
+.cta-wrap::before{content:'ॐ';position:absolute;font-size:260px;bottom:-50px;right:10px;color:rgba(255,255,255,.04);line-height:1;font-family:'Tiro Devanagari Marathi',serif;pointer-events:none}
+.cta-wrap h2{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,4vw,38px);font-weight:700;color:#fff;margin-bottom:10px}
+.cta-wrap p{font-family:'Tiro Devanagari Marathi',serif;color:rgba(255,255,255,.72);font-size:15px;margin-bottom:26px}
+.cta-btn{background:var(--g1);color:var(--r0);border:none;padding:13px 38px;border-radius:50px;font-size:15px;font-weight:700;transition:.2s;position:relative;z-index:1}
+.cta-btn:hover{background:var(--g2);transform:translateY(-2px)}
+
+/* ── FOOTER ────────────────────────────────── */
+footer{background:var(--r0);color:rgba(255,255,255,.5);text-align:center;padding:28px 24px;font-size:13px}
+.f-logo{font-family:'Cormorant Garamond',serif;font-size:22px;color:#fff;margin-bottom:8px}
+.f-logo em{color:var(--g2);font-style:normal}
+footer a{color:rgba(255,255,255,.4);cursor:pointer}
+
+/* ── MODALS ────────────────────────────────── */
+.overlay{display:none;position:fixed;inset:0;background:rgba(10,2,4,.6);z-index:1000;align-items:center;justify-content:center;padding:14px;backdrop-filter:blur(5px)}
+.overlay.open{display:flex}
+.modal{background:var(--wh);border-radius:18px;width:100%;max-width:580px;max-height:92vh;overflow-y:auto;padding:28px;position:relative;animation:mopen .3s ease}
+@keyframes mopen{from{opacity:0;transform:scale(.95) translateY(12px)}to{opacity:1;transform:scale(1) translateY(0)}}
+.modal-wide{max-width:660px}
+.modal-sm{max-width:430px}
+.mclose{position:absolute;top:14px;right:16px;width:30px;height:30px;border-radius:50%;background:var(--parch);border:none;font-size:18px;display:flex;align-items:center;justify-content:center;color:var(--muted);transition:.2s}
+.mclose:hover{background:var(--border)}
+.m-title{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;color:var(--r0);margin-bottom:18px;text-align:center}
+
+/* form elements */
+.fg{margin-bottom:13px}
+.fg label{display:block;font-size:12px;color:var(--muted);margin-bottom:4px;font-weight:500;letter-spacing:.3px}
+.fg input,.fg select,.fg textarea{width:100%;padding:10px 13px;border:1.5px solid var(--border);border-radius:var(--rads);font-size:13px;font-family:'Tiro Devanagari Marathi',serif;color:var(--text);outline:none;background:#fff;transition:.2s}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--r2);box-shadow:0 0 0 3px rgba(155,28,46,.07)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.frow3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:11px}
+
+/* file upload zone */
+.fzone{border:2px dashed var(--border);border-radius:var(--rads);padding:18px;text-align:center;cursor:pointer;transition:.2s}
+.fzone:hover{border-color:var(--r2);background:#fef9f8}
+.fzone input{display:none}
+.fz-icon{font-size:26px;margin-bottom:5px}
+.fz-txt{font-size:12px;color:var(--muted);font-family:'Tiro Devanagari Marathi',serif}
+.fz-name{font-size:12px;color:var(--r2);margin-top:4px;font-weight:500}
+
+/* alert */
+.alert{padding:11px 14px;border-radius:var(--rads);font-size:13px;margin-bottom:14px;text-align:center;display:none;font-family:'Tiro Devanagari Marathi',serif}
+.alert.show{display:block}
+.a-ok{background:#d1fae5;border:1px solid #6ee7b7;color:#065f46}
+.a-err{background:#fee2e2;border:1px solid #fca5a5;color:#991b1b}
+
+/* buttons */
+.btn-red{background:var(--r2);color:#fff;border:none;padding:11px 26px;border-radius:50px;font-size:14px;font-weight:500;transition:.2s;width:100%}
+.btn-red:hover{background:var(--r3)}
+.btn-gold{background:var(--g1);color:var(--r0);border:none;padding:11px 24px;border-radius:50px;font-size:14px;font-weight:600;transition:.2s}
+.btn-gold:hover{background:var(--g2)}
+.btn-sm{padding:8px 18px;border-radius:50px;font-size:13px;font-weight:500;border:none;cursor:pointer;transition:.2s}
+
+/* profile detail modal */
+.pd-head{display:flex;gap:18px;align-items:flex-start;padding-bottom:18px;margin-bottom:18px;border-bottom:1px solid var(--border)}
+.pd-avatar{width:76px;height:76px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:40px;background:var(--parch);border:2px solid var(--border);overflow:hidden}
+.pd-avatar img{width:100%;height:100%;object-fit:cover}
+.pd-name{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:700;color:var(--r0)}
+.pd-sub{font-family:'Tiro Devanagari Marathi',serif;font-size:13px;color:var(--muted);margin-top:3px;line-height:1.6}
+.pd-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:14px}
+.pd-item{background:var(--parch);border-radius:var(--rads);padding:10px 13px}
+.pd-item label{font-size:10px;color:var(--muted);letter-spacing:.8px;text-transform:uppercase;display:block;margin-bottom:2px}
+.pd-item span{font-size:13px;font-weight:500;color:var(--text);font-family:'Tiro Devanagari Marathi',serif}
+.pd-divider{font-size:11px;font-weight:600;color:var(--r2);letter-spacing:1px;text-transform:uppercase;margin:14px 0 9px;padding-bottom:5px;border-bottom:1px solid var(--border)}
+.pd-bio{background:var(--parch);border-radius:var(--rads);padding:12px;font-size:13px;line-height:1.8;color:var(--muted);font-family:'Tiro Devanagari Marathi',serif}
+.pd-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}
+
+/* toast */
+.toast{position:fixed;bottom:22px;right:22px;z-index:2000;padding:12px 20px;border-radius:11px;font-size:14px;color:#fff;display:none;animation:tin .3s ease;font-family:'Tiro Devanagari Marathi',serif;max-width:300px}
+.toast.show{display:block}
+.toast.ok{background:#065f46}
+.toast.err{background:#991b1b}
+@keyframes tin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── ADMIN PANEL ────────────────────────────── */
+#adminPg{display:none}
+/* login */
+.a-login-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--r0),#5a0f1e);padding:24px}
+.a-login-box{background:#fff;border-radius:18px;padding:38px;width:100%;max-width:360px;text-align:center;box-shadow:0 24px 64px rgba(0,0,0,.28)}
+.a-login-logo{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--r0);margin-bottom:5px}
+.a-login-logo em{color:var(--g1);font-style:normal}
+.a-login-sub{color:var(--muted);font-size:13px;margin-bottom:24px}
+.a-inp{width:100%;padding:11px 14px;border:1.5px solid var(--border);border-radius:10px;font-size:14px;font-family:'DM Sans',sans-serif;margin-bottom:11px;outline:none;transition:.2s}
+.a-inp:focus{border-color:var(--r2)}
+/* sidebar */
+.a-dash{display:flex;min-height:100vh}
+.sidebar{width:228px;background:var(--r0);min-height:100vh;position:fixed;top:0;left:0;bottom:0;z-index:800;display:flex;flex-direction:column}
+.sb-logo{padding:18px 18px 16px;border-bottom:1px solid rgba(255,255,255,.1)}
+.sb-logo span{font-family:'Cormorant Garamond',serif;font-size:19px;color:#fff}
+.sb-logo span em{color:var(--g2);font-style:normal}
+.sb-logo small{display:block;color:rgba(255,255,255,.38);font-size:11px;margin-top:2px}
+.sb-nav{flex:1;padding:10px 0}
+.sni{display:flex;align-items:center;gap:10px;padding:11px 18px;color:rgba(255,255,255,.65);font-size:14px;cursor:pointer;transition:.2s;border-left:3px solid transparent}
+.sni:hover{background:rgba(255,255,255,.07);color:#fff}
+.sni.active{background:rgba(255,255,255,.1);color:#fff;border-left-color:var(--g2)}
+.sni-ic{width:17px;text-align:center;font-size:13px}
+.sni-badge{margin-left:auto;background:var(--r2);color:#fff;border-radius:50%;width:17px;height:17px;display:flex;align-items:center;justify-content:center;font-size:10px}
+.sb-foot{padding:13px 18px;border-top:1px solid rgba(255,255,255,.09)}
+.sb-logout{width:100%;background:none;border:1px solid rgba(255,255,255,.22);color:rgba(255,255,255,.58);padding:8px;border-radius:8px;font-size:12px;transition:.2s}
+.sb-logout:hover{background:rgba(255,255,255,.07);color:#fff}
+/* main area */
+.a-main{margin-left:228px;flex:1;display:flex;flex-direction:column}
+.a-topbar{background:#fff;padding:13px 24px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100}
+.a-topbar h1{font-size:16px;color:var(--text);font-family:'Cormorant Garamond',serif}
+.a-content{padding:24px;flex:1}
+/* admin stats */
+.a-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:13px;margin-bottom:26px}
+.a-stat{background:#fff;border:1px solid var(--border);border-radius:var(--rad);padding:16px 18px}
+.a-stat-l{font-size:12px;color:var(--muted);margin-bottom:5px}
+.a-stat-v{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:var(--r0)}
+/* admin table */
+.a-tbl-wrap{background:#fff;border:1px solid var(--border);border-radius:var(--rad);overflow:hidden;margin-bottom:22px}
+.a-tbl-head{padding:13px 16px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
+.a-tbl-head h2{font-size:14px;color:var(--r0);font-family:'Cormorant Garamond',serif}
+.a-ctrl{padding:11px 16px;background:var(--parch);border-bottom:1px solid var(--border);display:flex;gap:9px;flex-wrap:wrap}
+.a-srch{flex:1;min-width:150px;padding:8px 11px;border:1px solid var(--border);border-radius:8px;font-size:13px;outline:none;font-family:'Tiro Devanagari Marathi',serif}
+.a-sel{padding:8px 11px;border:1px solid var(--border);border-radius:8px;font-size:13px;outline:none;cursor:pointer;font-family:'Tiro Devanagari Marathi',serif}
+.tbl-scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{background:var(--parch);padding:9px 13px;text-align:left;font-weight:500;color:var(--muted);border-bottom:1px solid var(--border);white-space:nowrap}
+td{padding:9px 13px;border-bottom:1px solid #f3ebe1;vertical-align:middle}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:#fdf9f4}
+.pill{display:inline-block;padding:2px 9px;border-radius:50px;font-size:11px}
+.pill-ok{background:#d1fae5;color:#065f46}
+.pill-pend{background:var(--g3);color:#92400e}
+.pill-blue{background:#dbeafe;color:#1e40af}
+.aa{padding:5px 9px;border-radius:7px;font-size:11px;border:none;cursor:pointer;margin-right:3px;transition:.2s;white-space:nowrap}
+.ag{background:#d1fae5;color:#065f46}.ag:hover{background:#065f46;color:#fff}
+.ab{background:#dbeafe;color:#1e40af}.ab:hover{background:#1e40af;color:#fff}
+.ar{background:#fee2e2;color:#991b1b}.ar:hover{background:#991b1b;color:#fff}
+.ax{background:#f3f4f6;color:#374151}.ax:hover{background:#374151;color:#fff}
+.no-data{padding:36px;text-align:center;color:#aaa;font-size:14px;font-family:'Tiro Devanagari Marathi',serif}
+/* admin form */
+.a-form-card{background:#fff;border:1px solid var(--border);border-radius:var(--rad);padding:24px;margin-bottom:22px}
+.a-form-card h2{font-family:'Cormorant Garamond',serif;font-size:19px;color:var(--r0);margin-bottom:18px}
+/* log */
+.log-item{padding:11px 16px;border-bottom:1px solid var(--border);display:flex;gap:13px;font-size:13px}
+.log-time{font-size:11px;color:var(--muted);white-space:nowrap;min-width:135px}
+
+/* ── RESPONSIVE ────────────────────────────── */
+@media(max-width:768px){
+  .nav-links a:not(.nav-reg){display:none}
+  .hbg{display:flex}
+  .srch{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:22px}
+  .stat-n{font-size:24px}
+  .frow,.frow3{grid-template-columns:1fr}
+  .pd-grid{grid-template-columns:1fr}
+  .sidebar{width:0;overflow:hidden}
+  .a-main{margin-left:0}
+  .a-stats{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){
+  .srch{grid-template-columns:1fr}
+  .hero-stats{flex-wrap:wrap;gap:16px}
+  .cta-wrap{padding:34px 18px}
+}
+</style>
+</head>
+<body>
+
+<!-- ╔══════════════════════════════╗ -->
+<!-- ║        PUBLIC WEBSITE        ║ -->
+<!-- ╚══════════════════════════════╝ -->
+<div id="pubSite">
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-logo">शुभ<em>विवाह</em></div>
+  <div class="nav-links">
+    <a href="#profiles">प्रोफाइल</a>
+    <a href="#features">वैशिष्ट्ये</a>
+    <a href="#stories">यश कथा</a>
+    <a onclick="gotoAdmin()">⚙ Admin</a>
+    <button class="nav-reg" onclick="openM('regModal')">मोफत नोंदणी</button>
+  </div>
+  <button class="hbg" onclick="openM('mobileMenu')"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-om">ॐ</div>
+  <div class="hero-inner">
+    <div class="hero-pill">🌸 मराठी मॅट्रिमोनियल पोर्टल</div>
+    <h1>तुमचा <em>जीवनसाथी</em><br>शोधा</h1>
+    <p class="hero-sub">लाखो मराठी कुटुंबांचा विश्वास — सुरक्षित, पारदर्शक आणि सोपे</p>
+    <div class="srch">
+      <select id="sg"><option value="">वधू / वर</option><option value="वधू">👩 वधू शोधा</option><option value="वर">👨 वर शोधा</option></select>
+      <select id="sc"><option value="">जात: सर्व</option><option>ब्राह्मण</option><option>मराठा</option><option>96 कुळी</option><option>CKP</option><option>माळी</option><option>नव बौद्ध</option></select>
+      <select id="sa"><option value="">वय: सर्व</option><option value="22-26">22–26</option><option value="27-30">27–30</option><option value="31-35">31–35</option><option value="36-60">36+</option></select>
+      <button class="srch-go" onclick="doSearch()">🔍 शोधा</button>
+    </div>
+    <div class="hero-stats">
+      <div><span class="stat-n" id="heroCount">0+</span><span class="stat-l">नोंदणी</span></div>
+      <div><span class="stat-n">१,२०,०००+</span><span class="stat-l">यशस्वी विवाह</span></div>
+      <div><span class="stat-n">२५+</span><span class="stat-l">वर्षांचा अनुभव</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROFILES SECTION -->
+<section class="sec" style="padding-top:56px" id="profiles">
+  <div class="sec-inner">
+    <div class="sec-label">प्रोफाइल</div>
+    <div class="sec-title">आजचे सुचवलेले जोडीदार</div>
+    <div class="chips" id="chipRow">
+      <div class="chip active" onclick="chipFilter(this,'')">सर्व</div>
+      <div class="chip" onclick="chipFilter(this,'ब्राह्मण')">ब्राह्मण</div>
+      <div class="chip" onclick="chipFilter(this,'मराठा')">मराठा</div>
+      <div class="chip" onclick="chipFilter(this,'96 कुळी')">96 कुळी</div>
+      <div class="chip" onclick="chipFilter(this,'CKP')">CKP</div>
+      <div class="chip" onclick="chipFilter(this,'माळी')">माळी</div>
+      <div class="chip" onclick="chipFilter(this,'नव बौद्ध')">नव बौद्ध</div>
+    </div>
+    <div class="pgrid" id="profileGrid"><div class="no-p">⏳ लोड होत आहे...</div></div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="sec feat-bg" id="features">
+  <div class="sec-inner">
+    <div class="sec-label">वैशिष्ट्ये</div>
+    <div class="sec-title">का निवडावे शुभविवाह?</div>
+    <div class="feat-grid">
+      <div class="feat"><div class="feat-icon">🔒</div><div class="feat-title">१००% सुरक्षित</div><div class="feat-desc">Admin-सत्यापित प्रोफाइल, कोणतेही बनावट नाही</div></div>
+      <div class="feat"><div class="feat-icon">📄</div><div class="feat-title">Biodata Upload</div><div class="feat-desc">PDF व फोटो biodata सहज अपलोड करा</div></div>
+      <div class="feat"><div class="feat-icon">🔍</div><div class="feat-title">Smart Search</div><div class="feat-desc">जात, वय, शहरानुसार शोधा</div></div>
+      <div class="feat"><div class="feat-icon">📱</div><div class="feat-title">Mobile Ready</div><div class="feat-desc">कोणत्याही डिव्हाइसवर सुंदर दिसते</div></div>
+      <div class="feat"><div class="feat-icon">⭐</div><div class="feat-title">Verified Profiles</div><div class="feat-desc">✓ बॅज सह सत्यापित प्रोफाइल</div></div>
+      <div class="feat"><div class="feat-icon">🎁</div><div class="feat-title">मोफत नोंदणी</div><div class="feat-desc">पूर्णपणे मोफत — आजच सुरुवात करा</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SUCCESS STORIES -->
+<section class="sec" id="stories">
+  <div class="sec-inner">
+    <div class="sec-label">यश कथा</div>
+    <div class="sec-title">आनंदी जोडपी</div>
+    <div class="stories-grid">
+      <div class="story"><p class="story-text">शुभविवाहमुळे माझा जीवनसाथी मिळाला. खूप सोपे आणि सुरक्षित होते. Admin खूप helpful होते.</p><div class="story-couple"><div class="s-avatar" style="background:#fef9f0">💑</div><div><div class="s-name">सुनील & प्रिया — पुणे</div><div class="s-loc">विवाह: मार्च 2024</div></div></div></div>
+      <div class="story"><p class="story-text">आम्ही दोघेही ब्राह्मण कुटुंबातून आहोत. जात-निहाय शोध खूप उपयुक्त ठरला. धन्यवाद शुभविवाह!</p><div class="story-couple"><div class="s-avatar" style="background:#f0fdf4">👨‍❤️‍👩</div><div><div class="s-name">राहुल & अनिता — मुंबई</div><div class="s-loc">विवाह: जून 2024</div></div></div></div>
+      <div class="story"><p class="story-text">Biodata upload feature खूपच छान आहे. PDF biodata पाठवता आली, त्यामुळे सर्व सोपे झाले.</p><div class="story-couple"><div class="s-avatar" style="background:#fdf4ff">🥰</div><div><div class="s-name">विकास & नेहा — नाशिक</div><div class="s-loc">विवाह: डिसेंबर 2024</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="sec">
+  <div class="sec-inner">
+    <div class="cta-wrap">
+      <h2>आजच तुमचे प्रोफाइल तयार करा</h2>
+      <p>मोफत नोंदणी करा आणि हजारो योग्य जोडीदार शोधा</p>
+      <button class="cta-btn" onclick="openM('regModal')">🌸 मोफत नोंदणी करा</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-logo">शुभ<em>विवाह</em></div>
+  <p style="margin-bottom:7px">लाखो मराठी कुटुंबांचा विश्वास</p>
+  <p>© 2025 शुभविवाह &nbsp;|&nbsp; <a onclick="gotoAdmin()">Admin Panel</a></p>
+</footer>
+
+</div><!-- /pubSite -->
+
+<!-- ╔══════════════════════════════╗ -->
+<!-- ║         ADMIN PANEL          ║ -->
+<!-- ╚══════════════════════════════╝ -->
+<div id="adminPg">
+  <!-- LOGIN -->
+  <div id="adminLogin" class="a-login-wrap">
+    <div class="a-login-box">
+      <div class="a-login-logo">शुभ<em>विवाह</em></div>
+      <div class="a-login-sub">Admin Panel — कृपया लॉगिन करा</div>
+      <div class="alert a-err" id="loginErr"></div>
+      <input class="a-inp" type="text" id="au" placeholder="Username (admin)" onkeydown="if(event.key==='Enter')doLogin()">
+      <input class="a-inp" type="password" id="ap" placeholder="Password (admin123)" onkeydown="if(event.key==='Enter')doLogin()">
+      <button class="btn-red" style="border-radius:10px;font-size:15px;padding:12px" onclick="doLogin()">लॉगिन करा →</button>
+      <p style="font-size:11px;color:#bbb;margin-top:12px">Default: admin / admin123</p>
+      <p style="font-size:12px;color:var(--muted);margin-top:10px;cursor:pointer" onclick="gotoPublic()">← Website वर जा</p>
+    </div>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div id="adminDash" style="display:none" class="a-dash">
+    <div class="sidebar">
+      <div class="sb-logo"><span>शुभ<em>विवाह</em></span><small>Admin Panel</small></div>
+      <div class="sb-nav">
+        <div class="sni active" data-tab="dashboard"><span class="sni-ic">📊</span>Dashboard</div>
+        <div class="sni" data-tab="allProfiles"><span class="sni-ic">👥</span>सर्व प्रोफाइल</div>
+        <div class="sni" data-tab="pending"><span class="sni-ic">⏳</span>Pending <span class="sni-badge" id="pendBadge">0</span></div>
+        <div class="sni" data-tab="addProfile"><span class="sni-ic">📤</span>प्रोफाइल जोडा</div>
+        <div class="sni" data-tab="contacts"><span class="sni-ic">📞</span>संपर्क विनंत्या</div>
+        <div class="sni" data-tab="actLog"><span class="sni-ic">📋</span>Activity Log</div>
+        <div class="sni" onclick="gotoPublic()" style="margin-top:8px;border-top:1px solid rgba(255,255,255,.09)"><span class="sni-ic">🌐</span>Website पहा</div>
+      </div>
+      <div class="sb-foot"><button class="sb-logout" onclick="doLogout()">🚪 लॉगआउट</button></div>
+    </div>
+    <div class="a-main">
+      <div class="a-topbar">
+        <h1 id="adminPageTitle">Dashboard</h1>
+        <div style="font-size:13px;color:var(--muted)">👤 Admin &nbsp;|&nbsp; <span id="adminDate"></span></div>
+      </div>
+      <div class="a-content" id="adminContent"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ╔══════════════════════════════╗ -->
+<!-- ║           MODALS             ║ -->
+<!-- ╚══════════════════════════════╝ -->
+
+<!-- REGISTER MODAL -->
+<div class="overlay" id="regModal">
+<div class="modal modal-wide">
+  <button class="mclose" onclick="closeM('regModal')">✕</button>
+  <div class="m-title">🌸 मोफत नोंदणी करा</div>
+  <div class="alert a-ok" id="regOk"></div>
+  <div class="alert a-err" id="regErr"></div>
+  <div class="frow">
+    <div class="fg"><label>पूर्ण नाव *</label><input id="rn" placeholder="उदा. सुप्रिया देशपांडे"></div>
+    <div class="fg"><label>लिंग *</label><select id="rg"><option value="">निवडा</option><option>वधू</option><option>वर</option></select></div>
+  </div>
+  <div class="frow">
+    <div class="fg"><label>जन्म तारीख *</label><input type="date" id="rd"></div>
+    <div class="fg"><label>जात *</label><select id="rc"><option value="">निवडा</option><option>ब्राह्मण</option><option>मराठा</option><option>96 कुळी</option><option>CKP</option><option>माळी</option><option>नव बौद्ध</option><option>इतर</option></select></div>
+  </div>
+  <div class="frow3">
+    <div class="fg"><label>शिक्षण</label><input id="re" placeholder="BE, MBA, MBBS..."></div>
+    <div class="fg"><label>व्यवसाय</label><input id="rj" placeholder="डॉक्टर, इंजिनीअर..."></div>
+    <div class="fg"><label>उत्पन्न</label><input id="ri" placeholder="5–8 लाख"></div>
+  </div>
+  <div class="frow">
+    <div class="fg"><label>शहर *</label><input id="rct" placeholder="पुणे, मुंबई..."></div>
+    <div class="fg"><label>मोबाइल *</label><input type="tel" id="rm" placeholder="10 अंकी नंबर"></div>
+  </div>
+  <div class="frow">
+    <div class="fg"><label>उंची</label><input id="rh" placeholder="5'4&quot;"></div>
+    <div class="fg"><label>Email</label><input type="email" id="rem" placeholder="email@example.com"></div>
+  </div>
+  <div class="frow">
+    <div class="fg"><label>वडिलांचे नाव</label><input id="rfn" placeholder="वडिलांचे नाव"></div>
+    <div class="fg"><label>आईचे नाव</label><input id="rmn" placeholder="आईचे नाव"></div>
+  </div>
+  <div class="fg"><label>स्वतःबद्दल माहिती</label><textarea id="rb" rows="3" placeholder="थोडक्यात स्वतःबद्दल लिहा..."></textarea></div>
+  <div class="fg"><label>जोडीदाराबद्दल अपेक्षा</label><textarea id="rx" rows="2" placeholder="कसा/कशी जोडीदार हवा/हवी..."></textarea></div>
+  <div class="frow">
+    <div class="fg">
+      <label>फोटो (JPG/PNG — Max 2MB)</label>
+      <div class="fzone" onclick="document.getElementById('rph').click()">
+        <input type="file" id="rph" accept=".jpg,.jpeg,.png,.webp" onchange="setFileName('rph','rfn2')">
+        <div class="fz-icon">📷</div><div class="fz-txt">फोटो निवडा</div>
+        <div class="fz-name" id="rfn2"></div>
+      </div>
+    </div>
+    <div class="fg">
+      <label>Biodata (PDF/Image — Max 5MB)</label>
+      <div class="fzone" onclick="document.getElementById('rbd').click()">
+        <input type="file" id="rbd" accept=".pdf,.jpg,.jpeg,.png" onchange="setFileName('rbd','rbdn')">
+        <div class="fz-icon">📄</div><div class="fz-txt">PDF किंवा Image</div>
+        <div class="fz-name" id="rbdn"></div>
+      </div>
+    </div>
+  </div>
+  <button class="btn-red" style="margin-top:8px;font-size:15px;padding:13px;border-radius:12px" onclick="submitReg()">नोंदणी करा →</button>
+</div>
+</div>
+
+<!-- PROFILE DETAIL MODAL -->
+<div class="overlay" id="detailModal">
+<div class="modal modal-wide">
+  <button class="mclose" onclick="closeM('detailModal')">✕</button>
+  <div id="detailContent"></div>
+</div>
+</div>
+
+<!-- CONTACT MODAL -->
+<div class="overlay" id="contactModal">
+<div class="modal modal-sm">
+  <button class="mclose" onclick="closeM('contactModal')">✕</button>
+  <div class="m-title">📞 संपर्क विनंती</div>
+  <div class="alert a-ok" id="cOk"></div>
+  <div class="alert a-err" id="cErr"></div>
+  <div class="fg"><label>तुमचे नाव *</label><input id="cn" placeholder="पूर्ण नाव"></div>
+  <div class="fg"><label>मोबाइल *</label><input type="tel" id="cm" placeholder="10 अंकी नंबर"></div>
+  <div class="fg"><label>Email</label><input type="email" id="ce" placeholder="email@example.com"></div>
+  <div class="fg"><label>संदेश</label><textarea id="cmsg" rows="3" placeholder="तुमचा संदेश..."></textarea></div>
+  <input type="hidden" id="cpid">
+  <button class="btn-red" style="font-size:14px;padding:12px;border-radius:12px;margin-top:6px" onclick="submitContact()">पाठवा →</button>
+</div>
+</div>
+
+<!-- MOBILE MENU -->
+<div class="overlay" id="mobileMenu">
+<div class="modal" style="max-width:300px;padding:22px">
+  <button class="mclose" onclick="closeM('mobileMenu')">✕</button>
+  <div style="display:flex;flex-direction:column;gap:3px;margin-top:14px">
+    <a href="#profiles" onclick="closeM('mobileMenu')" style="padding:12px 14px;border-radius:9px;font-size:15px;color:var(--text)">প্রোফাइল</a>
+    <a href="#features" onclick="closeM('mobileMenu')" style="padding:12px 14px;border-radius:9px;font-size:15px;color:var(--text)">वैशिष्ट्ये</a>
+    <a href="#stories" onclick="closeM('mobileMenu')" style="padding:12px 14px;border-radius:9px;font-size:15px;color:var(--text)">यश कथा</a>
+    <a onclick="closeM('mobileMenu');gotoAdmin()" style="padding:12px 14px;border-radius:9px;font-size:15px;color:var(--text);cursor:pointer">⚙ Admin</a>
+    <button class="btn-red" style="margin-top:10px;border-radius:11px" onclick="closeM('mobileMenu');openM('regModal')">🌸 मोफत नोंदणी</button>
+  </div>
+</div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<!-- ╔══════════════════════════════╗ -->
+<!-- ║         JAVASCRIPT           ║ -->
+<!-- ╚══════════════════════════════╝ -->
+<script>
+'use strict';
+
+// ─────────────────────────────────────────────
+//  DATA LAYER  (localStorage as database)
+// ─────────────────────────────────────────────
+const DB = {
+  getProfiles : ()  => JSON.parse(localStorage.getItem('sv_profiles') || '[]'),
+  saveProfiles: (p) => localStorage.setItem('sv_profiles', JSON.stringify(p)),
+  getContacts : ()  => JSON.parse(localStorage.getItem('sv_contacts') || '[]'),
+  saveContacts: (c) => localStorage.setItem('sv_contacts', JSON.stringify(c)),
+  getLogs     : ()  => JSON.parse(localStorage.getItem('sv_logs')     || '[]'),
+  addLog: (action, detail) => {
+    const logs = DB.getLogs();
+    logs.unshift({ action, detail, time: new Date().toLocaleString('mr-IN') });
+    if (logs.length > 300) logs.pop();
+    localStorage.setItem('sv_logs', JSON.stringify(logs));
+  }
+};
+
+// ─────────────────────────────────────────────
+//  SEED DEMO PROFILES
+// ─────────────────────────────────────────────
+function seedDemoData() {
+  if (DB.getProfiles().length > 0) return;
+  const bgs = ['#fef9f0','#f0fdf4','#fef3f2','#eff6ff','#fdf4ff','#fff7ed'];
+  DB.saveProfiles([
+    {id:1, name:'सुप्रिया देशपांडे', gender:'वधू', dob:'1998-04-12', age:26, caste:'ब्राह्मण', edu:'BE Computer', job:'सॉफ्टवेअर इंजिनीअर', income:'5–7 लाख', city:'पुणे', mobile:'9876543210', email:'supriya@email.com', height:"5'4\"", bio:'शांत स्वभावाची, संगीत आवडते. चांगल्या कुटुंबातून.', expectations:'सुशिक्षित, सरकारी नोकरी असलेला मुलगा हवा.', fatherName:'श्री. दत्तात्रय देशपांडे', motherName:'सौ. मंगला देशपांडे', verified:true, approved:true, premium:true, emoji:'👩', bg:bgs[0], photoData:'', biodataData:'', biodataName:'', views:45},
+    {id:2, name:'अमित जोशी', gender:'वर', dob:'1995-08-22', age:29, caste:'ब्राह्मण', edu:'MBBS', job:'डॉक्टर', income:'15–20 लाख', city:'मुंबई', mobile:'9765432109', email:'amit@email.com', height:"5'10\"", bio:'MBBS पूर्ण केले. हॉस्पिटलमध्ये कार्यरत. खेळ आवडतो.', expectations:'सुशिक्षित, संस्कारी मुलगी हवी.', fatherName:'श्री. रमेश जोशी', motherName:'सौ. सुमती जोशी', verified:true, approved:true, premium:false, emoji:'👨', bg:bgs[1], photoData:'', biodataData:'', biodataName:'', views:38},
+    {id:3, name:'प्रिया पाटील', gender:'वधू', dob:'1999-02-14', age:25, caste:'मराठा', edu:'BA', job:'शिक्षिका', income:'3–5 लाख', city:'नागपूर', mobile:'9654321098', email:'priya@email.com', height:"5'3\"", bio:'प्राथमिक शाळेत शिक्षिका. स्वयंपाक व वाचन आवडते.', expectations:'शेतकरी किंवा नोकरीदार मुलगा चालेल.', fatherName:'श्री. सुरेश पाटील', motherName:'सौ. लता पाटील', verified:false, approved:true, premium:false, emoji:'👩', bg:bgs[2], photoData:'', biodataData:'', biodataName:'', views:22},
+    {id:4, name:'राहुल मोरे', gender:'वर', dob:'1993-11-05', age:31, caste:'96 कुळी', edu:'CA', job:'चार्टर्ड अकाउंटंट', income:'20–25 लाख', city:'पुणे', mobile:'9543210987', email:'rahul@email.com', height:"5'9\"", bio:'स्वतःचा CA फर्म चालवतो. शांत कुटुंबातून.', expectations:'उच्चशिक्षित, नोकरी करणारी मुलगी हवी.', fatherName:'श्री. विजय मोरे', motherName:'सौ. कमल मोरे', verified:true, approved:true, premium:true, emoji:'👨', bg:bgs[3], photoData:'', biodataData:'', biodataName:'', views:57},
+    {id:5, name:'नेहा शिंदे', gender:'वधू', dob:'1997-06-30', age:27, caste:'माळी', edu:'BNSc', job:'नर्स', income:'4–6 लाख', city:'नाशिक', mobile:'9432109876', email:'neha@email.com', height:"5'5\"", bio:'नर्सिंग करत आहे. सेवाभावी वृत्तीची.', expectations:'साध्या घरातील मुलगा हवा आहे.', fatherName:'श्री. दिनेश शिंदे', motherName:'सौ. वंदना शिंदे', verified:true, approved:true, premium:false, emoji:'👩', bg:bgs[4], photoData:'', biodataData:'', biodataName:'', views:31},
+    {id:6, name:'विकास भोसले', gender:'वर', dob:'1996-03-18', age:28, caste:'मराठा', edu:'BE Civil', job:'सिव्हिल इंजिनीअर', income:'8–12 लाख', city:'छत्रपती संभाजीनगर', mobile:'9321098765', email:'vikas@email.com', height:"5'11\"", bio:'सरकारी ठेकेदार. शेती देखील आहे. साध्या जीवनाची आवड.', expectations:'घरगुती, स्वयंपाक जाणणारी मुलगी हवी.', fatherName:'श्री. बाळासाहेब भोसले', motherName:'सौ. सुनंदा भोसले', verified:false, approved:true, premium:false, emoji:'👨', bg:bgs[5], photoData:'', biodataData:'', biodataName:'', views:18},
+    {id:7, name:'अनिता कुलकर्णी', gender:'वधू', dob:'2000-09-08', age:24, caste:'ब्राह्मण', edu:'BCA', job:'Software Developer', income:'4–6 लाख', city:'कोल्हापूर', mobile:'9210987654', email:'anita@email.com', height:"5'2\"", bio:'नवीन नोकरी मिळाली आहे. छान स्वयंपाक करते.', expectations:'समजूतदार व चांगल्या घरचा मुलगा हवा.', fatherName:'श्री. महेश कुलकर्णी', motherName:'सौ. भारती कुलकर्णी', verified:true, approved:true, premium:false, emoji:'👩', bg:'#f0fdf4', photoData:'', biodataData:'', biodataName:'', views:29},
+    {id:8, name:'संदीप कांबळे', gender:'वर', dob:'1994-05-25', age:30, caste:'नव बौद्ध', edu:'MBA', job:'बँक मॅनेजर', income:'12–18 लाख', city:'पुणे', mobile:'9109876543', email:'sandeep@email.com', height:"5'8\"", bio:'स्टेट बँकेत मॅनेजर. स्वतःचे घर आहे. प्रवास आवडतो.', expectations:'नोकरी करणारी, सुशिक्षित मुलगी हवी.', fatherName:'श्री. रमेश कांबळे', motherName:'सौ. माया कांबळे', verified:true, approved:true, premium:true, emoji:'👨', bg:'#fdf4ff', photoData:'', biodataData:'', biodataName:'', views:44},
+  ]);
+}
+
+// ─────────────────────────────────────────────
+//  RENDER PUBLIC PROFILES
+// ─────────────────────────────────────────────
+let cachedProfiles = [];
+
+function renderProfiles(list) {
+  const grid = document.getElementById('profileGrid');
+  if (!list.length) { grid.innerHTML = '<div class="no-p">🙏 कोणतेही प्रोफाइल आढळले नाही. फिल्टर बदला.</div>'; return; }
+  grid.innerHTML = list.map(p => `
+    <div class="pcard" onclick="viewProfile(${p.id})">
+      <div class="pcard-img" style="background:${p.bg || '#fef9f0'}">
+        ${p.photoData ? `<img src="${p.photoData}" alt="${p.name}">` : `<span>${p.emoji || '👤'}</span>`}
+        ${p.premium ? '<span class="prebadge">⭐ Premium</span>' : ''}
+        <span class="vbadge ${p.verified ? 'v' : 'n'}">${p.verified ? '✓ सत्यापित' : 'नवीन'}</span>
+      </div>
+      <div class="pcard-body">
+        <div class="pcard-name">${p.name}</div>
+        <div class="pcard-meta">${p.age} वर्षे • ${p.job || '—'}<br>${p.city || '—'} • ${p.edu || '—'}</div>
+        <div class="pcard-caste">${p.caste}</div>
+        <div class="pcard-btns">
+          <button class="pbtn" onclick="event.stopPropagation();viewProfile(${p.id})">प्रोफाइल</button>
+          <button class="pbtn pri" onclick="event.stopPropagation();openContact(${p.id})">संपर्क</button>
+        </div>
+      </div>
+    </div>`).join('');
+}
+
+function loadPublicProfiles() {
+  const approved = DB.getProfiles().filter(p => p.approved);
+  cachedProfiles = approved;
+  document.getElementById('heroCount').textContent = approved.length + '+';
+  renderProfiles(approved);
+}
+
+function chipFilter(el, caste) {
+  document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+  el.classList.add('active');
+  renderProfiles(caste ? cachedProfiles.filter(p => p.caste === caste) : cachedProfiles);
+}
+
+function doSearch() {
+  const g = document.getElementById('sg').value;
+  const c = document.getElementById('sc').value;
+  const a = document.getElementById('sa').value;
+  let list = DB.getProfiles().filter(p => p.approved);
+  if (g) list = list.filter(p => p.gender === g);
+  if (c) list = list.filter(p => p.caste === c);
+  if (a) { const [mn, mx] = a.split('-').map(Number); list = list.filter(p => p.age >= mn && p.age <= mx); }
+  renderProfiles(list);
+  document.getElementById('profiles').scrollIntoView({ behavior: 'smooth' });
+}
+
+// ─────────────────────────────────────────────
+//  VIEW PROFILE DETAIL
+// ─────────────────────────────────────────────
+function viewProfile(id) {
+  const p = DB.getProfiles().find(x => x.id === id);
+  if (!p) return;
+  // increment views
+  const all = DB.getProfiles();
+  const idx = all.findIndex(x => x.id === id);
+  if (idx >= 0) { all[idx].views = (all[idx].views || 0) + 1; DB.saveProfiles(all); }
+
+  document.getElementById('detailContent').innerHTML = `
+    <div class="pd-head">
+      <div class="pd-avatar">
+        ${p.photoData ? `<img src="${p.photoData}" alt="${p.name}">` : `<span style="font-size:40px">${p.emoji || '👤'}</span>`}
+      </div>
+      <div>
+        <div class="pd-name">${p.name} ${p.verified ? '<span style="font-size:13px;color:#065f46">✓ सत्यापित</span>' : ''}</div>
+        <div class="pd-sub">${p.gender} • ${p.age} वर्षे • ${p.caste}<br>${p.city || ''} ${p.job ? '• ' + p.job : ''}</div>
+        ${p.bio ? `<div style="margin-top:10px;font-family:'Tiro Devanagari Marathi',serif;font-size:13px;color:var(--muted);line-height:1.75">${p.bio}</div>` : ''}
+      </div>
+    </div>
+    <div class="pd-divider">वैयक्तिक माहिती</div>
+    <div class="pd-grid">
+      <div class="pd-item"><label>शिक्षण</label><span>${p.edu || '—'}</span></div>
+      <div class="pd-item"><label>व्यवसाय</label><span>${p.job || '—'}</span></div>
+      <div class="pd-item"><label>उत्पन्न</label><span>${p.income || '—'}</span></div>
+      <div class="pd-item"><label>उंची</label><span>${p.height || '—'}</span></div>
+      <div class="pd-item"><label>शहर</label><span>${p.city || '—'}</span></div>
+      <div class="pd-item"><label>जन्म तारीख</label><span>${p.dob || '—'}</span></div>
+    </div>
+    ${p.fatherName || p.motherName ? `
+    <div class="pd-divider">कौटुंबिक माहिती</div>
+    <div class="pd-grid">
+      <div class="pd-item"><label>वडिलांचे नाव</label><span>${p.fatherName || '—'}</span></div>
+      <div class="pd-item"><label>आईचे नाव</label><span>${p.motherName || '—'}</span></div>
+    </div>` : ''}
+    ${p.expectations ? `<div class="pd-divider">अपेक्षा</div><div class="pd-bio">${p.expectations}</div>` : ''}
+    <div class="pd-actions">
+      <button class="btn-red" style="flex:1;padding:11px;border-radius:12px" onclick="openContact(${p.id});closeM('detailModal')">📞 संपर्क करा</button>
+      ${p.biodataData ? `<button class="btn-gold" style="padding:11px 20px;border-radius:12px" onclick="downloadBiodata(${p.id})">📄 Biodata डाउनलोड</button>` : ''}
+    </div>`;
+  openM('detailModal');
+}
+
+function downloadBiodata(id) {
+  const p = DB.getProfiles().find(x => x.id === id);
+  if (p && p.biodataData) { const a = document.createElement('a'); a.href = p.biodataData; a.download = p.biodataName || 'biodata'; a.click(); }
+}
+
+// ─────────────────────────────────────────────
+//  REGISTRATION
+// ─────────────────────────────────────────────
+function submitReg() {
+  const name   = gv('rn'), gender = gv('rg'), dob = gv('rd'),
+        caste  = gv('rc'), city   = gv('rct'), mobile = gv('rm');
+  if (!name || !gender || !dob || !caste || !city || !mobile) {
+    showAlert('regErr', '❌ कृपया * चिन्हांकित माहिती भरा'); return;
+  }
+  if (!/^\d{10}$/.test(mobile)) { showAlert('regErr', '❌ मोबाइल 10 अंकी असावा'); return; }
+
+  const age    = Math.floor((new Date() - new Date(dob)) / (365.25 * 86400000));
+  const emojis = { 'वधू': ['👩','🙍‍♀️'], 'वर': ['👨','🧑'] };
+  const bgs    = ['#fef9f0','#f0fdf4','#fef3f2','#eff6ff','#fdf4ff','#fff7ed'];
+  const emoji  = (emojis[gender] || ['👤'])[0];
+  const bg     = bgs[Math.floor(Math.random() * bgs.length)];
+  const phFile = document.getElementById('rph').files[0];
+  const bdFile = document.getElementById('rbd').files[0];
+
+  if (phFile && phFile.size > 2 * 1024 * 1024) { showAlert('regErr', '❌ फोटो 2MB पेक्षा कमी असावा'); return; }
+  if (bdFile && bdFile.size > 5 * 1024 * 1024) { showAlert('regErr', '❌ Biodata 5MB पेक्षा कमी असावी'); return; }
+
+  const save = (photoData = '', biodataData = '', biodataName = '') => {
+    const profiles = DB.getProfiles();
+    profiles.push({
+      id: Date.now(), name, gender, dob, age, caste,
+      edu: gv('re'), job: gv('rj'), income: gv('ri'), city, mobile,
+      email: gv('rem'), height: gv('rh'), bio: gv('rb'),
+      expectations: gv('rx'), fatherName: gv('rfn'), motherName: gv('rmn'),
+      verified: false, approved: false, premium: false,
+      emoji, bg, photoData, biodataData, biodataName, views: 0
+    });
+    DB.saveProfiles(profiles);
+    DB.addLog('REGISTER', `${name} (${gender}) ने नोंदणी केली`);
+    showAlert('regOk', '✅ नोंदणी यशस्वी! Admin Approval नंतर तुमचे प्रोफाइल दिसेल.');
+    setTimeout(() => { closeM('regModal'); resetRegForm(); }, 3200);
+  };
+
+  const tasks = [], res = { ph: '', bd: '', bdn: '' };
+  if (phFile) tasks.push(new Promise(r => { const fr = new FileReader(); fr.onload = e => { res.ph = e.target.result; r(); }; fr.readAsDataURL(phFile); }));
+  if (bdFile) { res.bdn = bdFile.name; tasks.push(new Promise(r => { const fr = new FileReader(); fr.onload = e => { res.bd = e.target.result; r(); }; fr.readAsDataURL(bdFile); })); }
+  Promise.all(tasks).then(() => save(res.ph, res.bd, res.bdn));
+}
+
+function resetRegForm() {
+  ['rn','rd','re','rj','ri','rct','rm','rem','rh','rb','rx','rfn','rmn'].forEach(id => { const el = document.getElementById(id); if (el) el.value = ''; });
+  ['rg','rc'].forEach(id => { document.getElementById(id).value = ''; });
+  ['rfn2','rbdn'].forEach(id => { document.getElementById(id).textContent = ''; });
+}
+
+// ─────────────────────────────────────────────
+//  CONTACT
+// ─────────────────────────────────────────────
+function openContact(pid) {
+  document.getElementById('cpid').value = pid;
+  ['cOk','cErr'].forEach(id => hideAlert(id));
+  openM('contactModal');
+}
+
+function submitContact() {
+  const name   = gv('cn'), mobile = gv('cm');
+  const pid    = document.getElementById('cpid').value;
+  if (!name || !mobile) { showAlert('cErr', '❌ नाव व मोबाइल आवश्यक आहे'); return; }
+  if (!/^\d{10}$/.test(mobile)) { showAlert('cErr', '❌ मोबाइल 10 अंकी असावा'); return; }
+
+  const p = DB.getProfiles().find(x => x.id == pid);
+  const contacts = DB.getContacts();
+  contacts.push({
+    id: Date.now(), fromName: name, fromMobile: mobile,
+    fromEmail: gv('ce'), toId: pid, toName: p?.name || '—',
+    message: gv('cmsg'), time: new Date().toLocaleString('mr-IN')
+  });
+  DB.saveContacts(contacts);
+  DB.addLog('CONTACT', `${name} ने ${p?.name || '#' + pid} शी संपर्क केला`);
+  showAlert('cOk', '✅ संपर्क विनंती पाठवली! Admin लवकरच संपर्क करेल.');
+  setTimeout(() => closeM('contactModal'), 2600);
+}
+
+// ─────────────────────────────────────────────
+//  NAVIGATION: PUBLIC ↔ ADMIN
+// ─────────────────────────────────────────────
+function gotoAdmin() {
+  document.getElementById('pubSite').style.display = 'none';
+  document.getElementById('adminPg').style.display = 'block';
+  if (localStorage.getItem('sv_adminAuth') === '1') showAdminDash();
+  else document.getElementById('adminLogin').style.display = 'flex';
+}
+
+function gotoPublic() {
+  document.getElementById('pubSite').style.display = 'block';
+  document.getElementById('adminPg').style.display = 'none';
+}
+
+// ─────────────────────────────────────────────
+//  ADMIN AUTH
+// ─────────────────────────────────────────────
+function doLogin() {
+  const u = document.getElementById('au').value.trim();
+  const p = document.getElementById('ap').value;
+  if (u === 'admin' && p === 'admin123') {
+    localStorage.setItem('sv_adminAuth', '1');
+    hideAlert('loginErr');
+    showAdminDash();
+  } else {
+    showAlert('loginErr', '❌ चुकीचे username किंवा password');
+  }
+}
+
+function doLogout() {
+  localStorage.removeItem('sv_adminAuth');
+  document.getElementById('adminDash').style.display = 'none';
+  document.getElementById('adminLogin').style.display = 'flex';
+}
+
+function showAdminDash() {
+  document.getElementById('adminLogin').style.display = 'none';
+  document.getElementById('adminDash').style.display = 'flex';
+  document.getElementById('adminDate').textContent = new Date().toLocaleDateString('mr-IN');
+  updatePendBadge();
+  document.querySelectorAll('.sni[data-tab]').forEach(el =>
+    el.addEventListener('click', () => showAdminTab(el.dataset.tab))
+  );
+  showAdminTab('dashboard');
+}
+
+function updatePendBadge() {
+  document.getElementById('pendBadge').textContent = DB.getProfiles().filter(p => !p.approved).length;
+}
+
+// ─────────────────────────────────────────────
+//  ADMIN TABS
+// ─────────────────────────────────────────────
+const tabNames = { dashboard:'Dashboard', allProfiles:'सर्व प्रोफाइल', pending:'Pending Approval', addProfile:'प्रोफाइल जोडा', contacts:'संपर्क विनंत्या', actLog:'Activity Log' };
+
+function showAdminTab(tab) {
+  document.querySelectorAll('.sni[data-tab]').forEach(el => el.classList.toggle('active', el.dataset.tab === tab));
+  document.getElementById('adminPageTitle').textContent = tabNames[tab] || tab;
+  const c = document.getElementById('adminContent');
+  if (tab === 'dashboard')   renderAdminDashboard(c);
+  else if (tab === 'allProfiles') renderAllProfiles(c);
+  else if (tab === 'pending')     renderPendingProfiles(c);
+  else if (tab === 'addProfile')  renderAddProfileForm(c);
+  else if (tab === 'contacts')    renderContacts(c);
+  else if (tab === 'actLog')      renderActivityLog(c);
+}
+
+// Dashboard
+function renderAdminDashboard(c) {
+  const all = DB.getProfiles();
+  const s = {
+    total: all.length,
+    approved: all.filter(p => p.approved).length,
+    pending: all.filter(p => !p.approved).length,
+    verified: all.filter(p => p.verified).length,
+    vadhu: all.filter(p => p.gender === 'वधू').length,
+    var: all.filter(p => p.gender === 'वर').length,
+    contacts: DB.getContacts().length
+  };
+  c.innerHTML = `
+    <div class="a-stats">
+      <div class="a-stat"><div class="a-stat-l">एकूण नोंदणी</div><div class="a-stat-v">${s.total}</div></div>
+      <div class="a-stat"><div class="a-stat-l">Approved</div><div class="a-stat-v">${s.approved}</div></div>
+      <div class="a-stat"><div class="a-stat-l">Pending</div><div class="a-stat-v">${s.pending}</div></div>
+      <div class="a-stat"><div class="a-stat-l">Verified ✓</div><div class="a-stat-v">${s.verified}</div></div>
+      <div class="a-stat"><div class="a-stat-l">वधू</div><div class="a-stat-v">${s.vadhu}</div></div>
+      <div class="a-stat"><div class="a-stat-l">वर</div><div class="a-stat-v">${s.var}</div></div>
+      <div class="a-stat"><div class="a-stat-l">संपर्क</div><div class="a-stat-v">${s.contacts}</div></div>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
+      <h2 style="font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--r0)">⏳ Pending प्रोफाइल</h2>
+      <button class="btn-sm" style="background:var(--r2);color:#fff" onclick="showAdminTab('pending')">सर्व पहा →</button>
+    </div>
+    <div id="dashPendingTbl"></div>`;
+  buildAdminTable(document.getElementById('dashPendingTbl'), all.filter(p => !p.approved).slice(0, 5));
+}
+
+// All profiles with filters
+function renderAllProfiles(c) {
+  c.innerHTML = `
+    <div class="a-tbl-wrap">
+      <div class="a-ctrl">
+        <input class="a-srch" id="aq" placeholder="🔍 नाव, शहर, जात..." oninput="filterAdminProfiles()">
+        <select class="a-sel" id="ag" onchange="filterAdminProfiles()">
+          <option value="">सर्व</option><option value="वधू">वधू</option><option value="वर">वर</option>
+        </select>
+        <select class="a-sel" id="ac" onchange="filterAdminProfiles()">
+          <option value="">सर्व जात</option>
+          <option>ब्राह्मण</option><option>मराठा</option><option>96 कुळी</option><option>CKP</option><option>माळी</option><option>नव बौद्ध</option>
+        </select>
+        <select class="a-sel" id="as" onchange="filterAdminProfiles()">
+          <option value="">सर्व स्थिती</option><option value="1">Approved</option><option value="0">Pending</option>
+        </select>
+      </div>
+      <div id="allProfTbl"></div>
+    </div>`;
+  filterAdminProfiles();
+}
+
+function filterAdminProfiles() {
+  const q = (document.getElementById('aq')?.value || '').toLowerCase();
+  const g = document.getElementById('ag')?.value || '';
+  const c = document.getElementById('ac')?.value || '';
+  const s = document.getElementById('as')?.value || '';
+  let list = DB.getProfiles();
+  if (q) list = list.filter(p => p.name.toLowerCase().includes(q) || (p.city || '').toLowerCase().includes(q) || (p.caste || '').toLowerCase().includes(q));
+  if (g) list = list.filter(p => p.gender === g);
+  if (c) list = list.filter(p => p.caste === c);
+  if (s === '1') list = list.filter(p => p.approved);
+  if (s === '0') list = list.filter(p => !p.approved);
+  buildAdminTable(document.getElementById('allProfTbl'), list);
+}
+
+function renderPendingProfiles(c) {
+  c.innerHTML = '<div class="a-tbl-wrap"><div id="pendTbl"></div></div>';
+  buildAdminTable(document.getElementById('pendTbl'), DB.getProfiles().filter(p => !p.approved));
+}
+
+function buildAdminTable(container, list) {
+  if (!container) return;
+  if (!list.length) { container.innerHTML = '<div class="no-data">कोणताही रेकॉर्ड नाही</div>'; return; }
+  container.innerHTML = `<div class="tbl-scroll"><table>
+    <thead><tr>
+      <th>#</th><th>नाव</th><th>लिंग</th><th>वय</th><th>जात</th><th>शहर</th><th>व्यवसाय</th><th>स्थिती</th><th>Biodata</th><th>दृश्ये</th><th>कृती</th>
+    </tr></thead>
+    <tbody>${list.map((p, i) => `<tr>
+      <td>${i + 1}</td>
+      <td><strong>${p.name}</strong></td>
+      <td>${p.gender}</td><td>${p.age}</td><td>${p.caste}</td><td>${p.city || '—'}</td><td>${p.job || '—'}</td>
+      <td>
+        <span class="pill ${p.approved ? 'pill-ok' : 'pill-pend'}">${p.approved ? 'Approved' : 'Pending'}</span>
+        ${p.verified ? '<span class="pill pill-blue" style="margin-left:3px">✓</span>' : ''}
+      </td>
+      <td>${p.biodataData ? `<button class="aa ax" onclick="adminDownload(${p.id})">📄</button>` : '<span style="color:#ccc;font-size:11px">—</span>'}</td>
+      <td>${p.views || 0}</td>
+      <td style="white-space:nowrap">
+        <button class="aa ax" onclick="adminViewProfile(${p.id})">👁</button>
+        ${!p.approved ? `<button class="aa ag" onclick="adminApprove(${p.id},true)">✓ Approve</button>` : `<button class="aa ar" onclick="adminApprove(${p.id},false)">✗ Block</button>`}
+        ${!p.verified ? `<button class="aa ab" onclick="adminVerify(${p.id})">⭐ Verify</button>` : ''}
+        <button class="aa ar" onclick="adminDelete(${p.id})">🗑</button>
+      </td>
+    </tr>`).join('')}
+    </tbody>
+  </table></div>`;
+}
+
+// Add profile form (admin)
+function renderAddProfileForm(c) {
+  c.innerHTML = `
+    <div class="a-form-card">
+      <h2>📤 नवीन प्रोफाइल / Biodata जोडा</h2>
+      <div class="alert a-ok" id="addOk"></div>
+      <div class="frow">
+        <div class="fg"><label>पूर्ण नाव *</label><input id="un" placeholder="उदा. सुप्रिया देशपांडे"></div>
+        <div class="fg"><label>लिंग *</label><select id="ug"><option value="">निवडा</option><option>वधू</option><option>वर</option></select></div>
+      </div>
+      <div class="frow">
+        <div class="fg"><label>जन्म तारीख *</label><input type="date" id="ud"></div>
+        <div class="fg"><label>जात *</label><select id="uc"><option value="">निवडा</option><option>ब्राह्मण</option><option>मराठा</option><option>96 कुळी</option><option>CKP</option><option>माळी</option><option>नव बौद्ध</option><option>इतर</option></select></div>
+      </div>
+      <div class="frow3">
+        <div class="fg"><label>शिक्षण</label><input id="ue" placeholder="BE, MBA..."></div>
+        <div class="fg"><label>व्यवसाय</label><input id="uj" placeholder="डॉक्टर..."></div>
+        <div class="fg"><label>उत्पन्न</label><input id="ui" placeholder="5–8 लाख"></div>
+      </div>
+      <div class="frow3">
+        <div class="fg"><label>शहर *</label><input id="uct" placeholder="पुणे"></div>
+        <div class="fg"><label>मोबाइल</label><input type="tel" id="um" placeholder="10 अंकी"></div>
+        <div class="fg"><label>उंची</label><input id="uh" placeholder="5'6&quot;"></div>
+      </div>
+      <div class="frow">
+        <div class="fg"><label>Email</label><input type="email" id="uem" placeholder="email@example.com"></div>
+        <div class="fg"><label>वडिलांचे नाव</label><input id="ufn" placeholder="वडिलांचे नाव"></div>
+      </div>
+      <div class="frow">
+        <div class="fg"><label>आईचे नाव</label><input id="umn" placeholder="आईचे नाव"></div>
+      </div>
+      <div class="fg"><label>परिचय / Bio</label><textarea id="ub" rows="3" placeholder="व्यक्तीबद्दल थोडक्यात..."></textarea></div>
+      <div class="fg"><label>जोडीदाराबद्दल अपेक्षा</label><textarea id="ux" rows="2" placeholder="अपेक्षा लिहा..."></textarea></div>
+      <div class="frow">
+        <div class="fg"><label>Approved?</label><select id="uap"><option value="1">✅ हो (लगेच दिसेल)</option><option value="0">नाही — Pending</option></select></div>
+        <div class="fg"><label>Verified?</label><select id="uvr"><option value="1">✅ हो — सत्यापित</option><option value="0">नाही</option></select></div>
+      </div>
+      <div class="frow">
+        <div class="fg">
+          <label>फोटो (JPG/PNG)</label>
+          <div class="fzone" onclick="document.getElementById('uph').click()">
+            <input type="file" id="uph" accept=".jpg,.jpeg,.png,.webp" onchange="setFileName('uph','uphn')">
+            <div class="fz-icon">📷</div><div class="fz-txt">फोटो निवडा</div>
+            <div class="fz-name" id="uphn"></div>
+          </div>
+        </div>
+        <div class="fg">
+          <label>Biodata (PDF/Image)</label>
+          <div class="fzone" onclick="document.getElementById('ubd').click()">
+            <input type="file" id="ubd" accept=".pdf,.jpg,.jpeg,.png" onchange="setFileName('ubd','ubdn')">
+            <div class="fz-icon">📄</div><div class="fz-txt">PDF किंवा Image</div>
+            <div class="fz-name" id="ubdn"></div>
+          </div>
+        </div>
+      </div>
+      <button class="btn-red" style="margin-top:8px;font-size:15px;padding:13px;border-radius:12px" onclick="adminSubmitProfile()">✅ प्रोफाइल जोडा</button>
+    </div>`;
+}
+
+function adminSubmitProfile() {
+  const name = gv('un'), gender = gv('ug'), dob = gv('ud'), caste = gv('uc'), city = gv('uct');
+  if (!name || !gender || !dob || !caste || !city) { showToast('❌ कृपया * माहिती भरा', 'err'); return; }
+
+  const age    = Math.floor((new Date() - new Date(dob)) / (365.25 * 86400000));
+  const bgs    = ['#fef9f0','#f0fdf4','#fef3f2','#eff6ff','#fdf4ff','#fff7ed'];
+  const emoji  = gender === 'वधू' ? '👩' : '👨';
+  const bg     = bgs[Math.floor(Math.random() * bgs.length)];
+  const phFile = document.getElementById('uph').files[0];
+  const bdFile = document.getElementById('ubd').files[0];
+
+  const save = (photoData = '', biodataData = '', biodataName = '') => {
+    const profiles = DB.getProfiles();
+    profiles.push({
+      id: Date.now(), name, gender, dob, age, caste,
+      edu: gv('ue'), job: gv('uj'), income: gv('ui'), city,
+      mobile: gv('um'), email: gv('uem'), height: gv('uh'),
+      bio: gv('ub'), expectations: gv('ux'),
+      fatherName: gv('ufn'), motherName: gv('umn'),
+      verified: document.getElementById('uvr').value === '1',
+      approved: document.getElementById('uap').value === '1',
+      premium: false, emoji, bg, photoData, biodataData, biodataName, views: 0
+    });
+    DB.saveProfiles(profiles);
+    DB.addLog('ADMIN_ADD', `Admin ने ${name} (${gender}) जोडले`);
+    updatePendBadge();
+    loadPublicProfiles();
+    showAlert('addOk', '✅ प्रोफाइल यशस्वीरीत्या जोडले!');
+    setTimeout(() => renderAddProfileForm(document.getElementById('adminContent')), 2500);
+  };
+
+  const tasks = [], res = { ph: '', bd: '', bdn: '' };
+  if (phFile) tasks.push(new Promise(r => { const fr = new FileReader(); fr.onload = e => { res.ph = e.target.result; r(); }; fr.readAsDataURL(phFile); }));
+  if (bdFile) { res.bdn = bdFile.name; tasks.push(new Promise(r => { const fr = new FileReader(); fr.onload = e => { res.bd = e.target.result; r(); }; fr.readAsDataURL(bdFile); })); }
+  Promise.all(tasks).then(() => save(res.ph, res.bd, res.bdn));
+}
+
+// Contacts list
+function renderContacts(c) {
+  const list = DB.getContacts();
+  c.innerHTML = `<div class="a-tbl-wrap"><div class="tbl-scroll"><table>
+    <thead><tr><th>#</th><th>नाव</th><th>मोबाइल</th><th>Email</th><th>Profile</th><th>संदेश</th><th>वेळ</th></tr></thead>
+    <tbody>${list.length ? list.map((r, i) => `<tr>
+      <td>${i+1}</td><td><strong>${r.fromName}</strong></td>
+      <td>${r.fromMobile}</td><td>${r.fromEmail || '—'}</td>
+      <td>${r.toName}</td>
+      <td style="max-width:200px;font-size:12px">${r.message || '—'}</td>
+      <td style="font-size:11px;white-space:nowrap">${r.time}</td>
+    </tr>`).join('') : '<tr><td colspan="7" style="text-align:center;padding:28px;color:#aaa">कोणती विनंती नाही</td></tr>'}
+    </tbody>
+  </table></div></div>`;
+}
+
+// Activity log
+function renderActivityLog(c) {
+  const logs = DB.getLogs();
+  c.innerHTML = `<div class="a-tbl-wrap">${logs.length
+    ? logs.map(l => `<div class="log-item"><span class="log-time">${l.time}</span><span><strong>${l.action}</strong> — ${l.detail}</span></div>`).join('')
+    : '<div class="no-data">कोणताही log नाही</div>'}
+  </div>`;
+}
+
+// ─────────────────────────────────────────────
+//  ADMIN PROFILE ACTIONS
+// ─────────────────────────────────────────────
+function adminApprove(id, val) {
+  const profiles = DB.getProfiles();
+  const idx = profiles.findIndex(x => x.id === id);
+  if (idx >= 0) { profiles[idx].approved = val; DB.saveProfiles(profiles); }
+  DB.addLog('APPROVE', `${profiles[idx]?.name} — approved=${val}`);
+  showToast(val ? '✅ Approved!' : '✅ Blocked', 'ok');
+  updatePendBadge(); loadPublicProfiles();
+  const cur = document.querySelector('.sni.active[data-tab]')?.dataset.tab;
+  if (cur) showAdminTab(cur);
+}
+
+function adminVerify(id) {
+  const profiles = DB.getProfiles();
+  const idx = profiles.findIndex(x => x.id === id);
+  if (idx >= 0) { profiles[idx].verified = true; DB.saveProfiles(profiles); }
+  DB.addLog('VERIFY', `${profiles[idx]?.name} — verified`);
+  showToast('⭐ Verified!', 'ok');
+  loadPublicProfiles();
+  const cur = document.querySelector('.sni.active[data-tab]')?.dataset.tab;
+  if (cur) showAdminTab(cur);
+}
+
+function adminDelete(id) {
+  if (!confirm('हे प्रोफाइल कायमचे हटवायचे?')) return;
+  const profiles = DB.getProfiles();
+  const name = profiles.find(x => x.id === id)?.name;
+  DB.saveProfiles(profiles.filter(x => x.id !== id));
+  DB.addLog('DELETE', `${name} हटवले`);
+  showToast('🗑 प्रोफाइल हटवले', 'ok');
+  updatePendBadge(); loadPublicProfiles();
+  const cur = document.querySelector('.sni.active[data-tab]')?.dataset.tab;
+  if (cur) showAdminTab(cur);
+}
+
+function adminDownload(id) {
+  const p = DB.getProfiles().find(x => x.id === id);
+  if (p?.biodataData) { const a = document.createElement('a'); a.href = p.biodataData; a.download = p.biodataName || 'biodata'; a.click(); }
+  else showToast('Biodata उपलब्ध नाही', 'err');
+}
+
+function adminViewProfile(id) {
+  const p = DB.getProfiles().find(x => x.id === id);
+  if (!p) return;
+  document.getElementById('detailContent').innerHTML = `
+    <div class="pd-head">
+      <div class="pd-avatar">${p.photoData ? `<img src="${p.photoData}">` : `<span style="font-size:40px">${p.emoji || '👤'}</span>`}</div>
+      <div>
+        <div class="pd-name">${p.name}</div>
+        <div class="pd-sub">${p.gender} • ${p.age} वर्षे • ${p.caste}<br>${p.city || ''} • ${p.mobile || ''}</div>
+      </div>
+    </div>
+    <div class="pd-grid">
+      <div class="pd-item"><label>शिक्षण</label><span>${p.edu || '—'}</span></div>
+      <div class="pd-item"><label>व्यवसाय</label><span>${p.job || '—'}</span></div>
+      <div class="pd-item"><label>मोबाइल</label><span>${p.mobile || '—'}</span></div>
+      <div class="pd-item"><label>Email</label><span>${p.email || '—'}</span></div>
+      <div class="pd-item"><label>Approved</label><span>${p.approved ? '✅ हो' : '❌ नाही'}</span></div>
+      <div class="pd-item"><label>Verified</label><span>${p.verified ? '✅ हो' : '❌ नाही'}</span></div>
+      <div class="pd-item"><label>दृश्ये</label><span>${p.views || 0}</span></div>
+      <div class="pd-item"><label>जन्म तारीख</label><span>${p.dob || '—'}</span></div>
+    </div>
+    ${p.bio ? `<div class="pd-bio" style="margin-top:12px">${p.bio}</div>` : ''}
+    <div class="pd-actions">
+      ${p.biodataData ? `<button class="btn-gold" style="padding:11px 18px;border-radius:12px" onclick="adminDownload(${p.id})">📄 Biodata</button>` : ''}
+      ${!p.approved ? `<button class="btn-red" style="flex:1;padding:11px;border-radius:12px" onclick="adminApprove(${p.id},true);closeM('detailModal')">✓ Approve करा</button>` : ''}
+      ${!p.verified ? `<button class="btn-sm" style="background:#1e40af;color:#fff;padding:11px 18px;border-radius:12px" onclick="adminVerify(${p.id});closeM('detailModal')">⭐ Verify करा</button>` : ''}
+      <button class="btn-sm" style="background:#991b1b;color:#fff;padding:11px 18px;border-radius:12px" onclick="adminDelete(${p.id});closeM('detailModal')">🗑 हटवा</button>
+    </div>`;
+  openM('detailModal');
+}
+
+// ─────────────────────────────────────────────
+//  UTILITIES
+// ─────────────────────────────────────────────
+const openM  = id => document.getElementById(id).classList.add('open');
+const closeM = id => document.getElementById(id).classList.remove('open');
+const gv     = id => (document.getElementById(id)?.value || '').trim();
+
+function showAlert(id, msg) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.textContent = msg; el.classList.add('show');
+}
+function hideAlert(id) {
+  const el = document.getElementById(id);
+  if (el) el.classList.remove('show');
+}
+function showToast(msg, type = 'ok') {
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.className = `toast show ${type}`;
+  setTimeout(() => t.classList.remove('show'), 3000);
+}
+function setFileName(inputId, labelId) {
+  const f = document.getElementById(inputId)?.files[0];
+  const el = document.getElementById(labelId);
+  if (f && el) el.textContent = '✅ ' + f.name;
+}
+
+// Close overlays by clicking backdrop
+document.querySelectorAll('.overlay').forEach(m =>
+  m.addEventListener('click', e => { if (e.target === m) m.classList.remove('open'); })
+);
+
+// ─────────────────────────────────────────────
+//  INIT
+// ─────────────────────────────────────────────
+seedDemoData();
+loadPublicProfiles();
+</script>
+</body>
+</html>
